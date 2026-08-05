@@ -30,7 +30,7 @@ dependencies = [
     "urllib3>=2.7.0",
     "requests>=2.33.0",
     "certifi>=2025.4.26",
-    "cryptography>=46.0.7",
+    "cryptography>=50.0.0",
     "idna>=3.15",
 ]
 
@@ -62,7 +62,7 @@ all = ["ml-service[dbt,airflow,kafka,dev]"]
 override-dependencies = [
     "urllib3>=2.7.0",
     "requests>=2.33.0",
-    "cryptography>=46.0.7",
+    "cryptography>=50.0.0",
     "certifi>=2025.4.26",
     "idna>=3.15",
     "aiohttp>=3.13.4",
